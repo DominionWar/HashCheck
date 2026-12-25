@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="HashCheck: File checksums, made and verified">
+  <rect width="1200" height="300" fill="#2b1d4f"/>
+  <g fill="#c9a8ff" font-family="Consolas,Menlo,monospace" font-size="22" opacity=".35"><text x="850" y="95">ba7816bf 8f01cfea</text><text x="850" y="130">414140de 5dae2223</text><text x="850" y="165">b00361a3 96177a9c</text><text x="850" y="200">b410ff61 f20015ad</text></g>
+  <g transform="translate(72 86)"><g fill="none" stroke="#c9a8ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M50 30 42 98M82 30l-8 68M30 50h70M26 78h70"/></g></g>
+  <text x="236" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="66" font-weight="600" fill="#f3edff">HashCheck</text>
+  <text x="238" y="196" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#b7a6dd">File checksums, made and verified</text>
+</svg>
